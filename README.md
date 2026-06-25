@@ -212,19 +212,6 @@ This dashboard helps:
 
 ---
 
-# 📁 Repository Structure
-
-```text
-Netflix-Movies-and-TV-Shows-Dashboard/
-│
-├── dashboard(13).jpg
-├── Netflix Dashboard.pbix
-├── netflix_titles.csv
-└── README.md
-```
-
----
-
 # 📚 Skills Demonstrated
 
 - Data Cleaning
